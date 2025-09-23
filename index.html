@@ -3,42 +3,19 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Responsive Landing Page</title>
+  <title>To-Do List</title>
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <!-- Header -->
-  <header>
-    <div class="logo">MyLogo</div>
-    <nav>
-      <ul class="nav-links">
-        <li><a href="#">Home</a></li>
-        <li><a href="#">About</a></li>
-        <li><a href="#">Services</a></li>
-        <li><a href="#">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
-
-  <!-- Hero Section -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Welcome to Our Landing Page</h1>
-      <p>We help you build modern, responsive websites with ease.</p>
-      <a href="#" class="btn">Get Started</a>
+  <div class="todo-container">
+    <h1>📝 To-Do List</h1>
+    <div class="input-group">
+      <input type="text" id="taskInput" placeholder="Enter a new task...">
+      <button id="addBtn">Add</button>
     </div>
-  </section>
+    <ul id="taskList"></ul>
+  </div>
 
-  <!-- Footer -->
-  <footer>
-    <p>Follow us:</p>
-    <div class="social">
-      <a href="#">Facebook</a> |
-      <a href="#">Twitter</a> |
-      <a href="#">LinkedIn</a>
-    </div>
-    <p>&copy; 2025 My Website</p>
-  </footer>
+  <script src="script.js"></script>
 </body>
 </html>
-
